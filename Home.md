@@ -5,8 +5,17 @@ for a network admin to get a glimpse of the overall health statistics of the ser
 
 The front end is implemented as a client-side project in JavaScript using AngularJS framework.The backend is implemented in Java as RESTFul apis using Spring MVC framwork.
 
+What is implemented :-
+* A dashboard home page which shows over all statistics of all servers. Categorize servers as Critical, Warning, OK health status categories. Gauge indicator of the resources of server in highest severity state. 
 
+Health monitor graph which shows the history in past 12 hours.
 
+* Drill down on the overall statistics table and show servers by CPU/  NW/ Disk utilization.
+
+What is to be implemented :- 
+* Server specific details page (Summary, alerts, monitors )
+
+Project wireframe :-  
 
 
 
